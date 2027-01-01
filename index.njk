@@ -8,7 +8,17 @@ eleventyNavigation:
 <div class="intro-panel mb-5 p-4 p-lg-5">
   <p class="eyebrow mb-3">{{ metadata.description }}</p>
   <h1 class="mb-4">Building software.<br>Sharing what I learn.</h1>
-  {% include "blurb-about.njk" %}
+  <img class="rounded float-sm-end mx-auto mx-sm-3 mb-2 d-block d-sm-inline" src="{{ '/img/headshot-2025.jpg' | url }}" alt="" width="209" />
+  <p>
+    I’m Jeremy Knight, a Lead AI Engineer and software developer in Greater New Orleans.
+    I enjoy building dependable software, learning how things work, and sharing what I discover.
+  </p>
+  <p>
+    This site is where I write about AI, .NET, the tools I use, and projects I’m working on.
+    I’m also a mentor and community speaker who enjoys helping other developers learn.
+  </p>
+  <a class="btn btn-primary" href="{{ '/about/' | url }}">More about me <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+  <div style="clear: both;"></div>
 </div>
 
 {% set maxPosts = collections.posts.length | min(3) %}
