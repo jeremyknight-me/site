@@ -95,6 +95,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("img");
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/prismjs/components/prism-core.js": "js/vendor/prism/prism-core.js",
+    "node_modules/prismjs/plugins/line-numbers/prism-line-numbers.js": "js/vendor/prism/prism-line-numbers.js",
+    "node_modules/prismjs/plugins/toolbar/prism-toolbar.js": "js/vendor/prism/prism-toolbar.js",
+    "node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.js": "js/vendor/prism/prism-copy-to-clipboard.js",
+    "node_modules/prismjs/plugins/line-numbers/prism-line-numbers.css": "css/vendor/prism/prism-line-numbers.css",
+    "node_modules/prismjs/LICENSE": "js/vendor/prism/LICENSE"
+  });
   eleventyConfig.addPassthroughCopy("site.webmanifest");
   eleventyConfig.addPassthroughCopy("staticwebapp.config.json");
   

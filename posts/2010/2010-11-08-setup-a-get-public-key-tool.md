@@ -24,7 +24,7 @@ The following steps will add a "Get Public Key' option to your Tools menu in Vis
 - Select 'Use Output window' checkbox
 - Click 'OK'
 
-<img src="../../../img/posts/2010/external-tools.png" alt="" class="img-fluid">
+<img src="{{ '/img/posts/2010/external-tools.png' | url }}" alt="" class="img-fluid">
 
 This will save you a ton of time if you are still using tools like Reflector to get the public key.
 

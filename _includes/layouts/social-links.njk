@@ -1,10 +1,8 @@
-<div class="row">
-  <div class="col text-center">
+<div class="container d-flex flex-wrap justify-content-center gap-2">
     {% for social in socials %}
       {% if social.enabled %}
-        <a rel="me" href="{{ social.url }}" class="px-2" target="_blank" title="{{ social.title }}"><i class="bi {{ social.icon }} fs-3"></i><span class="visually-hidden">{{ social.title }}</span></a>
+        <a class="d-inline-flex align-items-center justify-content-center text-decoration-none {{ socialLinkColor }}" rel="me" href="{{ social.url }}" target="_blank" title="{{ social.title }}"><i class="bi {{ social.icon }}" aria-hidden="true"></i><span class="visually-hidden">{{ social.title }}</span></a>
       {% endif %}
     {% endfor %}
-    <a href="{{ '/feed/feed.xml' | url }}" class="px-2" target="_blank" title="RSS Feed"><i class="bi bi-rss-fill fs-3"></i><span class="visually-hidden">RSS Feed</span></a>
-  </div>
+    <a class="d-inline-flex align-items-center justify-content-center text-decoration-none {{ socialLinkColor }}" href="{{ '/feed/feed.xml' | url }}" target="_blank" title="RSS Feed"><i class="bi bi-rss-fill" aria-hidden="true"></i><span class="visually-hidden">RSS Feed</span></a>
 </div>

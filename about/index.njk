@@ -6,15 +6,49 @@ eleventyNavigation:
   order: 3
 ---
 
-{% include "blurb-about.njk" %}
+<img class="rounded float-sm-end mx-auto mx-sm-3 mb-2 d-block d-sm-inline" src="{{ "/img/headshot-2025.jpg" | url }}" alt="" width="209" />
+<p>
+  I'm Jeremy Knight, a Lead AI Engineer and software developer based in Greater New Orleans.
+  I enjoy building solutions that are reliable, practical, and easy for people to use.
+</p>
+<p>
+  I lead our company's AI efforts and help decide which tools fit the way we work. That includes evaluating and governing Microsoft 365 Copilot, Copilot Studio, and GitHub Copilot. I also manage rollouts and training, helping people understand what the tools can do and how to use them in their work.
+</p>
+<p>
+  I also spend time building with these tools. I create agents and workflows in Copilot Studio,
+  build agents in Agent Builder, and use GitHub Copilot for both AI and non-AI applications.
+  I also use Microsoft 365 Copilot for research, summarizing documents,
+  and working through first drafts.
+</p>
+<p>
+  My background is in software development, with extensive experience in .NET, ASP.NET, C#,
+  SQL Server, and web technologies such as Blazor and Angular. I create open-source
+  projects both to learn and to share what I discover, ranging from developer utilities to
+  creative apps like the Photo Collage Screensaver.
+</p>
+<p>
+  I'm passionate about mentoring. I've learned a lot from the developers I've worked with,
+  and I enjoy sharing that knowledge with others. Since 2011,
+  I've been active in the developer community as a speaker and organizer for local .NET user groups
+  in New Orleans, Houma-Thibodaux, and <a href="https://www.brdnug.org/" target="_blank">Baton Rouge</a>.
+  I've presented at events like <a href="https://www.sqlsatbr.com/" target="_blank">SQL Saturday</a>,
+  covering topics such as unit testing, ADO.NET, and advanced software testing. In
+  <a href="https://sessionize.com/s/jeremy-knight/local-ai-for-.net/172204" target="_blank">Local AI for .NET</a>,
+  I introduce Foundry Local and show how to use local AI models in .NET applications.
+</p>
+<p>
+  I care about clear communication, dependable software, and helping the people around me succeed.
+</p>
+<div style="clear: both;"></div>
 
 <div class="text-center mt-3">
-    <a class="btn btn-dark" href="{{ '/recommendations/' | url }}"><i class="bi bi-star-fill"></i> Recommendations</a>
-    <a class="btn btn-dark" href="{{ '/tags/presentations/' | url }}"><i class="bi bi-projector-fill"></i> Presentations</a>
-    <a class="btn btn-dark" href="{{ '/toolbox/' | url }}"><i class="bi bi-tools"></i> Toolbox</a>
+    <a class="btn btn-primary" href="{{ '/recommendations/' | url }}"><i class="bi bi-star-fill"></i> Recommendations</a>
+    <a class="btn btn-primary" href="{{ '/tags/presentations/' | url }}"><i class="bi bi-projector-fill"></i> Presentations</a>
+    <a class="btn btn-primary" href="{{ '/toolbox/' | url }}"><i class="bi bi-tools"></i> Toolbox</a>
 </div>
 
 <hr>
+<h3>Portfolio</h3>
 {% include "blurb-portfolio.njk" %}
 <hr>
 {% include "blurb-certifications.njk" %}

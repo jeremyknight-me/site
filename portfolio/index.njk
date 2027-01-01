@@ -1,0 +1,22 @@
+---
+layout: layouts/page.njk
+title: Portfolio
+eleventyNavigation:
+  key: Portfolio
+  parentKey: About
+  order: 5
+---
+
+<p class="mb-4">
+  <a class="btn btn-outline-primary btn-sm" href="{{ '/about/' | url }}"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to About</a>
+</p>
+
+{% include "blurb-portfolio.njk" %}
+
+<p class="mt-4 mb-0">
+  <a class="btn btn-outline-primary btn-sm" href="{{ '/about/' | url }}"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to About</a>
+</p>
+
+<script defer>
+  document.addEventListener('DOMContentLoaded', (e) => window.jk.portfolio.init(), false);
+</script>
