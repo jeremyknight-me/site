@@ -27,7 +27,21 @@ eleventyNavigation:
 {% set postslistCounter = collections.posts | length %}
 {% include "postslist.njk" %}
 
-<div class="intro-panel mt-5 p-4 p-lg-5">
-  <h2 class="py-3">Recommendations</h2>
-  {% include "blurb-recommendations.njk" %}
-</div>
+<section class="intro-panel mt-5 p-4 p-lg-5" aria-labelledby="project-spotlight-title">
+  <p class="eyebrow mb-3">Project Spotlight</p>
+  <div class="row align-items-center g-4">
+    <div class="col-12">
+      <h2 id="project-spotlight-title" class="mb-3">Photo Collage Screensaver</h2>
+      <p>
+        A Windows screensaver written in .NET that turns photos on your computer into a rotating collage.
+        Choose your photo folders, how many photos appear at once, and how quickly they rotate.
+        It also supports multiple monitors.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-primary" href="https://github.com/jeremyknight-me/photocollage"><i class="bi bi-github me-1" aria-hidden="true"></i>View on GitHub</a>
+        <a class="btn btn-outline-primary" href="https://github.com/jeremyknight-me/photocollage/releases"><i class="bi bi-download me-1" aria-hidden="true"></i>Releases</a>
+      </div>
+      <p class="small mt-3 mb-0"><a href="{{ '/about/#github-repos' | url }}">More projects <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a></p>
+    </div>
+  </div>
+</section>

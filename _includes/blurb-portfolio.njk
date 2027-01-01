@@ -1,19 +1,24 @@
-<h3>Portfolio</h3>
-
-<div id="github-repos">
-    <div class="card">
-        <div class="card-header placeholder-glow"><span class="placeholder col-4"></span></div>
-        <div class="card-body">
-            <h6 class="card-subtitle placeholder-glow text-muted mb-2">
-                <span class="placeholder col-1"></span>
-                <span class="placeholder col-1"></span>
-                <span class="placeholder col-1"></span>
-            </h6>
-            <p class="card-text placeholder-glow">
-                <span class="placeholder col-12"></span>
+<div id="github-repos" aria-busy="true">
+  <p class="visually-hidden" role="status">Loading projects from GitHub.</p>
+  <div class="row row-cols-1 row-cols-md-2 g-4" aria-hidden="true">
+    {% for placeholder in [1, 2] %}
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-body d-flex flex-column p-4 placeholder-glow">
+            <span class="placeholder col-7 mb-3"></span>
+            <p class="mb-4">
+              <span class="placeholder col-12"></span>
+              <span class="placeholder col-9"></span>
             </p>
-            <a href="#" tabindex="-1" class="card-link disabled placeholder col-1"></a>
-            <a href="#" tabindex="-1" class="card-link disabled placeholder col-1"></a>
+            <div class="d-flex gap-2 mb-4">
+              <span class="placeholder col-2"></span>
+              <span class="placeholder col-3"></span>
+            </div>
+            <span class="placeholder col-6 mt-auto mb-3"></span>
+            <span class="placeholder col-4"></span>
+          </div>
         </div>
-    </div>
+      </div>
+    {% endfor %}
+  </div>
 </div>

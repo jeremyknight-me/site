@@ -121,6 +121,7 @@ pre code { color: var(--bs-body-color); }
 .card-subtitle { text-transform: none; letter-spacing: normal; font-weight: 400; }
 strong { font-weight: 800; }
 article img { max-width: 100%; height: auto; }
+.book-covers img { display: block; width: auto; height: 160px; object-fit: contain; }
 .site-header :focus-visible, .social-bar-footer a:focus-visible { outline-color: #c5ccd5; }
 
 .skip-nav-link {
