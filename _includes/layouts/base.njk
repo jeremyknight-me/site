@@ -29,8 +29,8 @@
     <a class="btn btn-primary visually-hidden-focusable position-absolute top-0 start-50 translate-middle-x z-3" href="#main-content">Skip Navigation</a>
     <nav class="navbar navbar-expand-lg navbar-dark site-header py-4">
       <div class="container">
-        <a class="navbar-brand brand" href="{{ '/' | url }}">{{ metadata.title }}</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
+        <a class="navbar-brand brand" href="{{ '/' | url }}" title="Home">{{ metadata.title }}</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation" title="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarColor02">
@@ -38,12 +38,12 @@
           {%- for entry in collections.all | eleventyNavigation %}
             {%- if not entry.parentKey -%}
             <li class="nav-item">
-              <a class="nav-link nav-label text-nowrap{% if entry.url == page.url %} active{% endif %}" href="{{ entry.url | url }}">{{ entry.title }}</a>
+              <a class="nav-link nav-label text-nowrap{% if entry.url == page.url %} active{% endif %}" href="{{ entry.url | url }}" title="{{ entry.title | escape }}">{{ entry.title }}</a>
             </li>
             {%- endif -%}
           {%- endfor %}
           </ul>
-          <button id="theme-toggle" class="theme-toggle ms-lg-3 mt-3 mt-lg-0" type="button" aria-label="Switch to dark mode" hidden>
+          <button id="theme-toggle" class="theme-toggle ms-lg-3 mt-3 mt-lg-0" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden>
             <i class="bi bi-moon-fill" id="theme-icon" aria-hidden="true"></i><span id="theme-label" class="d-lg-none">Dark mode</span>
           </button>
         </div>

@@ -14,6 +14,7 @@
     if (!toggle) return;
     const next = theme === "dark" ? "light" : "dark";
     toggle.setAttribute("aria-label", `Switch to ${next} mode`);
+    toggle.title = `Switch to ${next} mode`;
     document.getElementById("theme-label").textContent = `${next === "dark" ? "Dark" : "Light"} mode`;
     document.getElementById("theme-icon").className = `bi bi-${next === "dark" ? "moon" : "sun"}-fill`;
     toggle.hidden = false;
