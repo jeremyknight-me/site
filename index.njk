@@ -5,8 +5,9 @@ eleventyNavigation:
   order: 1
 ---
 
-<div class="mb-3 p-3" style="background: #efefef;">
-  <h4 class="text-center py-3">{{ metadata.description }}</h4>
+<div class="intro-panel mb-5 p-4 p-lg-5">
+  <p class="eyebrow mb-3">{{ metadata.description }}</p>
+  <h1 class="mb-4">Building software.<br>Sharing what I learn.</h1>
   {% include "blurb-about.njk" %}
 </div>
 
@@ -16,7 +17,7 @@ eleventyNavigation:
 {% set postslistCounter = collections.posts | length %}
 {% include "postslist.njk" %}
 
-<div class="mt-3 p-3" style="background: #efefef;">
-  <h1 class="py-3">Recommendations</h4>
+<div class="intro-panel mt-5 p-4 p-lg-5">
+  <h2 class="py-3">Recommendations</h2>
   {% include "blurb-recommendations.njk" %}
 </div>

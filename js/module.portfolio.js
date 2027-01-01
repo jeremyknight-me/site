@@ -40,7 +40,7 @@ let jkPortfolio = {
     getTopicHtml: function(topics) {
         let html = "";
         for (let topic of topics) {
-            html += `<span class="badge bg-light">${topic}</span> `;
+            html += `<span class="badge">${topic}</span> `;
         }
         return html;
     },
