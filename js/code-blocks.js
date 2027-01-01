@@ -10,7 +10,12 @@
       language: prism.util.getLanguage(code)
     });
 
-    const copyButton = code.closest('.code-toolbar')?.querySelector('.copy-to-clipboard-button');
+    const wrapper = code.closest('.code-toolbar');
+    wrapper?.classList.add('position-relative');
+    wrapper?.querySelector('.toolbar')?.classList.add('position-absolute', 'top-0', 'end-0', 'm-2', 'z-1');
+
+    const copyButton = wrapper?.querySelector('.copy-to-clipboard-button');
+    copyButton?.classList.add('btn', 'btn-outline-primary', 'btn-sm', 'text-nowrap');
     copyButton?.setAttribute('aria-live', 'polite');
   });
 })();

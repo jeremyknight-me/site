@@ -101,7 +101,6 @@ export default function (eleventyConfig) {
     "node_modules/prismjs/plugins/toolbar/prism-toolbar.js": "js/vendor/prism/prism-toolbar.js",
     "node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.js": "js/vendor/prism/prism-copy-to-clipboard.js",
     "node_modules/prismjs/plugins/line-numbers/prism-line-numbers.css": "css/vendor/prism/prism-line-numbers.css",
-    "node_modules/prismjs/plugins/toolbar/prism-toolbar.css": "css/vendor/prism/prism-toolbar.css",
     "node_modules/prismjs/LICENSE": "js/vendor/prism/LICENSE"
   });
   eleventyConfig.addPassthroughCopy("site.webmanifest");

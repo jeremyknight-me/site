@@ -13,7 +13,6 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha256-ecmcGh4Ok3+AilgWVyi37QCADwLvXvz80Q3+cUZOZ10=" crossorigin="anonymous">
     <link rel="stylesheet" href="{{ '/css/vendor/prism/prism-line-numbers.css' | url }}">
-    <link rel="stylesheet" href="{{ '/css/vendor/prism/prism-toolbar.css' | url }}">
     <link rel="stylesheet" href="{{ '/css/site.css' | url }}">
     <link rel="alternate" href="{{ metadata.feed.path | url }}" type="application/atom+xml" title="{{ metadata.title }}">
     <link rel="alternate" href="{{ metadata.jsonfeed.path | url }}" type="application/json" title="{{ metadata.title }}">
@@ -27,7 +26,7 @@
     </script>
   </head>
   <body>
-    <a class="btn btn-primary skip-nav-link" href="#main-content">Skip Navigation</a>
+    <a class="btn btn-primary visually-hidden-focusable position-absolute top-0 start-50 translate-middle-x z-3" href="#main-content">Skip Navigation</a>
     <nav class="navbar navbar-expand-lg navbar-dark site-header py-4">
       <div class="container">
         <a class="navbar-brand brand" href="{{ '/' | url }}">{{ metadata.title }}</a>
@@ -39,7 +38,7 @@
           {%- for entry in collections.all | eleventyNavigation %}
             {%- if not entry.parentKey -%}
             <li class="nav-item">
-              <a class="nav-link nav-label{% if entry.url == page.url %} active{% endif %}" href="{{ entry.url | url }}">{{ entry.title }}</a>
+              <a class="nav-link nav-label text-nowrap{% if entry.url == page.url %} active{% endif %}" href="{{ entry.url | url }}">{{ entry.title }}</a>
             </li>
             {%- endif -%}
           {%- endfor %}
@@ -51,7 +50,8 @@
       </div>
     </nav>
 
-    <nav class="container-fluid social-bar social-bar-header mb-0 mt-0 py-1" aria-label="social links nav">
+    <nav class="container-fluid bg-body-tertiary social-bar social-bar-header mb-0 mt-0 py-1" aria-label="social links nav">
+      {% set socialLinkColor = "link-body-emphasis" %}
       {% include "layouts/social-links.njk" %}
     </nav>
 
@@ -60,12 +60,13 @@
     </main>
 
     <footer class="container-fluid social-bar social-bar-footer mb-0 mt-3 py-3" aria-label="social links footer">
+      {% set socialLinkColor = "link-light" %}
       {% include "layouts/social-links.njk" %}
     </footer>
 
     <footer class="container-fluid primary-footer my-0 py-4" data-bs-theme="dark" aria-label="primary footer">
       <div class="container">
-        <div class="row">
+        <div class="row gy-4">
           <div class="col-md-4">
             {#
             <div class="input-group mb-3">
@@ -95,7 +96,7 @@
             <div>
               {% for tag in collections.categoryList %}
                 {% set tagUrl %}/tags/{{ tag | slug }}/{% endset %}
-                <a href="{{ tagUrl | url }}" title="{{ tag }}"><span class="badge">{{ tag }}</span></a>
+                <a href="{{ tagUrl | url }}" title="{{ tag }}"><span class="badge text-wrap text-start">{{ tag }}</span></a>
               {% endfor %}
             </div>
           </div>
@@ -103,7 +104,7 @@
             <h4 class="text-white">Tags <a href="{{ '/tags/' | url }}" class="text-muted fs-6">All</a></h4>
             {% for tag, count in collections.tagsByCount %}
               {% set tagUrl %}/tags/{{ tag | slug }}/{% endset %}
-              <a href="{{ tagUrl | url }}" title="{{ tag }} ({{ count }})"><span class="badge">{{ tag }}</span></a>
+              <a href="{{ tagUrl | url }}" title="{{ tag }} ({{ count }})"><span class="badge text-wrap text-start">{{ tag }}</span></a>
             {% endfor %}
           </div>
           <div class="col-md-4">

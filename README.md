@@ -19,6 +19,10 @@ The site uses plain Bootstrap 5.3.9 with custom styling in `css/site.css`, inclu
 light/dark Prism token colors for Eleventy's syntax highlighting. Update Bootstrap
 CSS and JavaScript versions and integrity hashes together in `_includes/layouts/base.njk`.
 
+Use Bootstrap components and utilities for layout, spacing, and standard controls.
+Keep `css/site.css` focused on the custom palette, typography, and visual details
+that Bootstrap does not supply, such as the fixed book-cover height and Prism colors.
+
 `js/theme.js` applies the OS color preference before styles load. The navigation
 toggle saves an explicit light/dark choice in local storage under `jk-theme`.
 Without a saved choice, the site follows changes to the OS preference.
