@@ -22,10 +22,13 @@ eleventyNavigation:
 </div>
 
 {% set maxPosts = collections.posts.length | min(3) %}
-<h1>Latest Posts <a href="{{ '/posts/' | url }}" class="text-muted fs-6">Archive</a></h1>
+<h1>Latest Posts</h1>
 {% set postslist = collections.posts | head(-3) %}
 {% set postslistCounter = collections.posts | length %}
 {% include "postslist.njk" %}
+<p class="text-end mt-3 mb-0">
+  <a class="btn btn-outline-primary" href="{{ '/posts/' | url }}">All Posts <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+</p>
 
 <section class="bg-body-tertiary mt-5 p-4 p-lg-5" aria-labelledby="project-spotlight-title">
   <p class="eyebrow mb-3">Project Spotlight</p>
