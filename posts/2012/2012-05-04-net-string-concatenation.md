@@ -24,7 +24,7 @@ String concatenation is a tool on every developer’s tool belt but in .NET ther
 
 A console application was prepared to test operation scenarios. The scenarios were timed using the [System.Diagnostics.Stopwatch class](http://msdn.microsoft.com/en-us/library/system.diagnostics.stopwatch.aspx "Stopwatch Class"). The full Visual Studio solution can be found in [my CodePlex project](http://jeremyknight.codeplex.com/ "Jeremy Knight - Code samples, snippets, etc from my personal blog.").
 
-<img src="../../../img/posts/2012/screenshot-single-run.png" alt="" class="mx-auto d-block mb-3">
+<img src="{{ '/img/posts/2012/screenshot-single-run.png' | url }}" alt="" class="mx-auto d-block mb-3">
 
 <h3>What Were the Results?</h3>
 
@@ -32,7 +32,7 @@ A console application was prepared to test operation scenarios. The scenarios we
 
 The Loop Concatenation scenario was built to test string concatenation within a loop. This data set had the most straight-forward results. The StringBuilder class gives the best performance when using concatenation in this scenaraio.
 
-<img src="../../../img/posts/2012/string-concat-loop-results.png" alt="" class="mx-auto d-block">
+<img src="{{ '/img/posts/2012/string-concat-loop-results.png' | url }}" alt="" class="mx-auto d-block">
 <div class="text-center"><em>Loop Concatenation Results (in milliseconds)</em></div>
 
 Code sample using StringBuilder in this scenario:
@@ -52,7 +52,7 @@ var testString = builder.ToString();
 
 The Full Name Concatenation scenario was built to test simple string concatenation in which few concatenations occur. It concatenates first name, a space, and last name. This is commonly used to build display names for a UI. These results point to the String.Concat method as the most efficient way to concatenate small numbers of strings.
 
-<img src="../../../img/posts/2012/string-concat-full-name-results.png" alt="" class="mx-auto d-block">
+<img src="{{ '/img/posts/2012/string-concat-full-name-results.png' | url }}" alt="" class="mx-auto d-block">
 <div class="text-center"><em>Full Name Concatenation Results (in ticks)</em></div>
 
 Code sample using String.Concat in this scenario:
@@ -67,7 +67,7 @@ string fullName = string.Concat(first, " ", last);
 
 The Long Text Concatenation scenario was built to test long concatenations in which many concatenations occur. It simulates building the body of an email message. These results also point to the String.Concat method as the most efficient. Comparing the prior scenario with this scenario you can begin to see pattern. As you add concatenations, the efficiency of String.Format and StringBuilder (when out of a looping scenario) declines.
 
-<img src="../../../img/posts/2012/string-concat-long-text-results.png" alt="" class="mx-auto d-block">
+<img src="{{ '/img/posts/2012/string-concat-long-text-results.png' | url }}" alt="" class="mx-auto d-block">
 <div class="text-center"><em>Long Text Concatenation Results (in ticks)</em></div>
 
 Code sample using String.Concat in this scenario:
@@ -98,7 +98,7 @@ var emailBody = string.Concat(values);
 
 The Date Concatenation scenario was built to test the formatting of dates. It formats a date into the sortable format of 2011-12-31T15:30:15. Of the people I've talked to about this little experiment, this one has surprised the most. Why? Because it is highly touted by articles, books, and even Microsoft as the way to format data and it's _extremely_ inefficient. The String.Format method is slower and less efficient than every other method tested, including the StringBuilder class, for formatting DateTime objects as strings.
 
-<img src="../../../img/posts/2012/string-concat-date-results.png" alt="" class="mx-auto d-block">
+<img src="{{ '/img/posts/2012/string-concat-date-results.png' | url }}" alt="" class="mx-auto d-block">
 <div class="text-center"><em>Date Concatentation Results (in ticks)</em></div>
 
 Code sample using String.Concat in this scenario:

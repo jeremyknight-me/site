@@ -16,9 +16,9 @@ We already had Netflix, Amazon, etc. for streaming content but local channels w
 <h3>The Antenna</h3>
 
 <picture>
-  <source srcset="../../../img/posts/2017/attic-antenna.avif" type="image/avif">
-  <source srcset="../../../img/posts/2017/attic-antenna.webp" type="image/webp">
-  <img src="../../../img/posts/2017/attic-antenna.jpg" alt="" class="img-fluid">
+  <source srcset="{{ '/img/posts/2017/attic-antenna.avif' | url }}" type="image/avif">
+  <source srcset="{{ '/img/posts/2017/attic-antenna.webp' | url }}" type="image/webp">
+  <img src="{{ '/img/posts/2017/attic-antenna.jpg' | url }}" alt="" class="img-fluid">
 </picture>
 
 <div class="text-center"><em>The strip of wood pictured has been replaced by 1 inch PVC so that the entire antenna can be pointed in the right direction.</em></div>
@@ -34,9 +34,9 @@ If you don't want a DVR, you'll need a coax splitter and coax cable runs to each
 <h3>The DVR System</h3>
 
 <picture>
-  <source srcset="../../../img/posts/2017/tablo.avif" type="image/avif">
-  <source srcset="../../../img/posts/2017/tablo.webp" type="image/webp">
-  <img src="../../../img/posts/2017/tablo.jpg" alt="" class="img-fluid">
+  <source srcset="{{ '/img/posts/2017/tablo.avif' | url }}" type="image/avif">
+  <source srcset="{{ '/img/posts/2017/tablo.webp' | url }}" type="image/webp">
+  <img src="{{ '/img/posts/2017/tablo.jpg' | url }}" alt="" class="img-fluid">
 </picture>
 
 For the DVR, we decided on a 4-tuner Tablo TV DVR ([https://www.tablotv.com/](https://www.tablotv.com/)) which allows recording up to 4 shows at a time. The Tablo requires a single coax run from the antenna to the Tablo and an external hard drive. To help you select a hard drive, their website has both a [suggestions page](https://www.tablotv.com/blog/tablo-usb-hard-drive-specifications-suggestions/) and a [community driven thread](https://community.tablotv.com/t/tested-hard-drives/130) to ensure you buy a hard drive that will work with the system. If you want to grab the drive that we purchased, it's a [3TB Seagate](https://www.amazon.com/gp/product/B00TKFEEJ4/) ([https://www.amazon.com/gp/product/B00TKFEEJ4/](https://www.amazon.com/gp/product/B00TKFEEJ4/)). I doubt we'll ever fill the drive but it gives us the ability to save movies and TV shows for as long as we want.
